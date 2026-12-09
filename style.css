@@ -302,3 +302,77 @@ footer {
 pre, code {
     direction: ltr;
 }
+
+/* Portfolio layout; shared article styles above remain available. */
+:root { color-scheme: dark; }
+body { background: #0b1120; }
+a { color: #38bdf8; }
+a:focus-visible { outline: 2px solid #7dd3fc; outline-offset: 6px; border-radius: 3px; }
+.skip-link { position: fixed; top: -100px; left: 20px; z-index: 1100; padding: 12px 20px; background: #38bdf8; color: #001018; }
+.skip-link:focus { top: 12px; }
+nav { gap: 20px; }
+.brand { color: #f1f5f9; font-size: 1.25rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 12px 22px; justify-content: center; }
+.nav-links a { margin: 0; font-size: .9375rem; }
+section { scroll-margin-top: 110px; }
+.hero { min-height: 85vh; display: grid; grid-template-columns: 1.7fr 1fr; gap: 65px; padding-top: 150px; padding-bottom: 65px; }
+.hero h1 { font-size: clamp(2.4rem, 4.5vw, 3.8rem); letter-spacing: -.045em; margin: 18px 0 25px; }
+.hero p { font-size: 1.125rem; }
+.eyebrow, .hero .eyebrow { color: #7dd3fc; font-size: .875rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.25; letter-spacing: -.025em; margin: 12px 0 30px; }
+h3 { color: #f1f5f9; line-height: 1.4; }
+p, li { color: #b6c3d6; }
+.leadership-note { border-left: 2px solid #38bdf8; padding: 10px 0 10px 28px; }
+.leadership-note .statement { font-size: 1.75rem; color: #f1f5f9; line-height: 1.4; }
+.leadership-note p { font-size: 1rem; }
+.buttons { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.btn { margin: 0; font-weight: 600; }
+.btn:hover { background: #7dd3fc; }
+.btn.secondary:hover { background: #334155; }
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; border-top: 1px solid #273449; border-bottom: 1px solid #273449; padding: 30px 0; }
+.metrics strong { display: block; font-size: 2rem; color: #f1f5f9; letter-spacing: -.03em; }
+.metrics span { display: block; color: #b6c3d6; margin-top: 8px; }
+.impact-cards { margin-top: 32px; }
+.card:hover { transform: none; }
+.card h3 { margin-top: 0; }
+.card p:last-child { margin-bottom: 0; }
+.about-layout { display: grid; grid-template-columns: 1fr 1.7fr; gap: 70px; }
+.prose p:first-child { margin-top: 0; }
+.timeline { border-left: 1px solid #273449; padding-left: 30px; }
+.role { padding: 0 0 28px; margin-bottom: 30px; border-bottom: 1px solid #273449; }
+.role:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+.role-heading { display: flex; justify-content: space-between; gap: 25px; }
+.role h3 { margin: 0; font-size: 1.25rem; }
+.company { margin: 6px 0 14px; color: #7dd3fc; }
+.period { margin: 0; white-space: nowrap; font-size: .9375rem; }
+.role ul { padding-left: 20px; }
+.role li { padding-left: 5px; margin-bottom: 10px; }
+.contact-panel { background: #111c30; border: 1px solid #273449; border-radius: 16px; padding: 45px; }
+.contact-panel p { max-width: 700px; }
+footer { color: #94a3b8; }
+@media (max-width: 850px) {
+    nav { flex-direction: column; padding: 16px; gap: 10px; }
+    .hero { grid-template-columns: 1fr; gap: 35px; padding-top: 170px; min-height: auto; }
+    .about-layout { grid-template-columns: 1fr; gap: 10px; }
+    section { scroll-margin-top: 145px; margin: 65px auto; }
+    .metrics { gap: 20px; }
+}
+@media (max-width: 550px) {
+    .nav-links { gap: 6px 15px; }
+    .nav-links a { font-size: .875rem; margin: 0; }
+    .hero { padding-top: 175px; }
+    .metrics { grid-template-columns: 1fr; }
+    .role-heading { flex-direction: column; gap: 0; }
+    .period { margin-bottom: 15px; }
+    .timeline { padding-left: 18px; }
+    .contact-panel { margin-left: 20px; margin-right: 20px; padding: 25px; }
+    .article-sources { grid-template-columns: minmax(0, 1fr); }
+    .cards { grid-template-columns: minmax(0, 1fr); }
+    .article-source { gap: 14px; }
+    .articles-header h1 { font-size: 2.25rem; }
+    .article-viewer article { padding: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card:hover { transition: none; }
+}
